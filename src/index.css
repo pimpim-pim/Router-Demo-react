@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+body{
+    background-color: rgb(229, 245, 239);
+}
+
+a.active{
+    font-weight: 700;
+    color: blueviolet;
+}
