@@ -20,5 +20,9 @@ import { fetchProducts } from "../api/products";
 
 
 
-]);
+],
+{
+    basename : "/Router-Demo-react",
+}
+);
 export default router;
